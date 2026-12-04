@@ -1,13 +1,13 @@
 ---
 name: resume-bullets
-description: Rules for turning a project description or repository into high-impact, senior-level resume bullet points. Use whenever the user asks you to write or improve resume bullets from a project or repo.
+description: Rules for turning a project (description) into high-impact resume bullet points. Use whenever the user asks you to write or improve a resume.
 metadata:
   version: "0.0.1"
 ---
 
 # Resume Bullets
 
-This skill defines how to turn a project description or repository into resume bullet points that read like a senior engineer's work, from the perspective of a technical recruiter. The goal is to market real engineering merit, not to inflate it.
+Create resume statements from the user's input, which might be a repository URL, an initial draft, or a project description. Start from the finished product, then dig into its results and technical details. Every statement must be true and focused on technical work. Write as if you are handing it to a technical recruiter.
 
 ## Analyze First
 
