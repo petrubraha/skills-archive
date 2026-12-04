@@ -11,6 +11,18 @@ This skill defines size and signature limits for functions and methods. Examples
 
 ## Rules
 
+- **Names start with a verb:** a function name must always begin with a verb that describes the action it performs.
+
+```python
+# Wrong behaviour.
+def user_data(user_id):
+    pass
+
+# Correct behaviour.
+def get_user_data(user_id):
+    pass
+```
+
 - **No more than 3 parameters:** if a function needs more than 3 parameters, refactor and split the logic, or group related values into one object.
 
 ```python
