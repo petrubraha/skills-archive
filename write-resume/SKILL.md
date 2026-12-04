@@ -1,5 +1,5 @@
 ---
-name: resume-bullets
+name: write-resume
 description: Rules for turning a project (description) into high-impact resume bullet points. Use whenever the user asks you to write or improve a resume.
 metadata:
   version: "0.0.1"
