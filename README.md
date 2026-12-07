@@ -42,23 +42,37 @@ Each skill is a folder with a `SKILL.md` file (frontmatter with `name` and `desc
 
 ### Workflow and process
 
-| Skill               | Covers                                       |
-| ------------------- | -------------------------------------------- |
-| `commit-changes`    | Shared type prefixes for branches and commits |
-| `implement-feature` | Plan-to-docs workflow and definition of done |
+| Skill               | Covers                                          |
+| ------------------- | ----------------------------------------------- |
+| `commit-changes`    | Shared type prefixes for branches and commits   |
+| `implement-feature` | Plan-to-docs workflow and definition of done    |
 | `implement-spec`    | Executing a spec step by step, commit by commit |
-| `write-spec`        | Step-by-step plans, one commit per step      |
+| `write-spec`        | Step-by-step plans, one commit per step         |
 
 ### Research and design
 
-| Skill                     | Covers                                              |
-| ------------------------- | --------------------------------------------------- |
-| `design-logo`             | App/project logo design brief, rules, and delivery  |
-| `find-existing-solutions` | Sourced prior-art and competitor comparison tables  |
+| Skill                     | Covers                                             |
+| ------------------------- | -------------------------------------------------- |
+| `design-logo`             | App/project logo design brief, rules, and delivery |
+| `find-existing-solutions` | Sourced prior-art and competitor comparison tables |
 
 ## Workflow
 
 Every skill is developed on its own branch named `feat/<skill-name>` and merged into `main` through a dedicated pull request.
+
+## Local Skills
+
+Init:
+
+```bash
+git clone https://github.com/petrubraha/skills-archive.git ~/.kiro/skills
+```
+
+Pull:
+
+```bash
+git pull ~/.kiro/skills
+```
 
 ## Comment Resolver Agent
 
