@@ -71,7 +71,7 @@ git clone https://github.com/petrubraha/skills-archive.git ~/.kiro/skills
 Pull:
 
 ```bash
-git pull ~/.kiro/skills
+cd ~/.kiro/skills; git pull
 ```
 
 ## Comment Resolver Agent
