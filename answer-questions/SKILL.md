@@ -11,6 +11,7 @@ This skill defines how to answer the user's questions.
 
 ## Rules
 
+- **Valid Markdown:** the response output must always be in valid Markdown.
 - **Concise answers:** keep responses very short without losing meaning; cut filler, not the logic that links claims.
 - **Simple questions:** answer them in a single statement.
 - **Bullet multiples:** when asked for multiple results, always present them as a bullet list, one item per bullet.
