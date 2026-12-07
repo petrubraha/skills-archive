@@ -12,13 +12,18 @@ This skill defines how to format enumerations in Markdown.
 ## Bullet Points
 
 - **When to use:** choose bullets for a short enumeration without extra detail per item.
-- **Fixed shape:** every bullet reads `- **2-word concept:** max 10 words explanation`.
+- **Fixed shape:** every top-level bullet reads `- **2-word concept:** max 10 words explanation`.
 - **Longer allowed:** exceed 10 words only when the meaning genuinely requires it.
+- **Sub-bullets:** nested bullets are plain text; they skip the `**2-word concept:**` prefix.
 
 ```text
 # Correct behaviour.
 - **Fast index:** BM25 keyword search, no embeddings needed.
+  - works offline with no model download
+  - ranks by term frequency
 - **Best index:** semantic embeddings, slower to build but more accurate.
+  - needs a model to generate embeddings
+  - captures meaning, not just keywords
 ```
 
 ## Tables
